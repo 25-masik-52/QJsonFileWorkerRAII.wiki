@@ -1,5 +1,5 @@
 # Welcome to the QJsonFileWorkerRAII wiki!
-Here I will describe the principles of my library and the documentation for working with it.
+Here you can find the documentation for working with QJsonFileWorkerRAII.
 
 Before reading the documentation, let's take a little look at the concept of RAII programming.
 
